@@ -1,190 +1,224 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>INSTMANU_Оплата</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INSTMANU — Калькулятор оплаты</title>
   <link
   rel="icon"
   type="image/x-icon"
   href="data:image/x-icon;base64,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">
   <style>
+    :root {
+      color-scheme: light;
+      --ink: #172433;
+      --muted: #546272;
+      --border: #d7dce2;
+      --blue: #17588c;
+      --blue-dark: #12466f;
+      --bg: #f3f5f7;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       min-height: 100vh;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #0f172a, #071133, #001529);
-      color: white;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
     }
-    .container {
-      max-width: 900px;
-      width: 100%;
-      background: rgba(2, 16, 40, 0.33);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      border-radius: 20px;
-      padding: 30px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
-      backdrop-filter: blur(8px);
+    .wrap { max-width: 1024px; padding: 0 32px; margin: 0 auto; }
+    .topbar { background: white; border-bottom: 1px solid var(--border); }
+    .topbar .wrap { height: 64px; display: flex; align-items: center; gap: 18px; }
+    .logo { font-size: 19px; font-weight: 750; letter-spacing: .035em; color: #16344c; }
+    .top-label { border-left: 1px solid var(--border); padding-left: 18px; color: var(--muted); font-size: 13px; }
+    main.wrap { padding-top: 56px; padding-bottom: 48px; }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 34px); line-height: 1.2; font-weight: 650; letter-spacing: -.025em; }
+    .intro { margin: 0 0 28px; color: var(--muted); }
+    .calculator { display: grid; grid-template-columns: 1fr 1fr; background: white; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+    .pane { min-width: 0; padding: 30px; }
+    .summary { border-left: 1px solid var(--border); background: #fafbfc; display: flex; flex-direction: column; }
+    h2 { font-size: 17px; line-height: 1.4; font-weight: 650; margin: 0 0 24px; }
+    .field { margin-bottom: 22px; }
+    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 7px; }
+    .input-shell { display: flex; align-items: center; border: 1px solid #aeb8c2; background: white; border-radius: 4px; min-height: 46px; }
+    .input-shell:focus-within { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+    input { outline: none; border: none; background: transparent; padding: 12px 14px; min-width: 0; width: 100%; color: var(--ink); font: inherit; font-variant-numeric: tabular-nums; }
+    input::placeholder { color: #687485; }
+    .unit { font-size: 13px; color: var(--muted); padding-right: 14px; }
+    .hint { margin: 7px 0 0; color: var(--muted); font-size: 12px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    button { font: inherit; font-weight: 600; min-height: 44px; padding: 10px 20px; border: 1px solid transparent; border-radius: 4px; cursor: pointer; }
+    button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    .primary { color: white; background: var(--blue); }
+    .primary:hover { background: var(--blue-dark); }
+    .primary:disabled { background: #e0e5ea; color: #546272; cursor: wait; }
+    .secondary { border-color: #b7c1ca; background: white; color: var(--ink); }
+    .secondary:hover { background: #f1f3f5; }
+    .error { margin: 12px 0 0; color: #a32626; font-size: 13px; }
+    .error:empty { display: none; }
+    .items { margin: 0; }
+    .item { display: flex; justify-content: space-between; gap: 16px; padding: 15px 0; border-bottom: 1px solid var(--border); align-items: baseline; }
+    .item:first-child { padding-top: 0; }
+    dt { color: var(--muted); font-size: 14px; }
+    dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .rate-note { color: var(--muted); font-size: 12px; line-height: 1.5; margin: 10px 0 0; }
+    .rate-note.warning { color: #894a16; }
+    .total { margin-top: auto; padding-top: 30px; }
+    .total-label { font-weight: 600; font-size: 14px; color: #34495c; }
+    .result { margin: 5px 0 0; font-size: clamp(29px, 4.5vw, 40px); font-weight: 650; line-height: 1.2; letter-spacing: -.035em; color: #163c5a; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    .formula { font-size: 12px; margin: 14px 0 0; color: var(--muted); }
+    @media (max-width: 700px) {
+      .wrap { padding-inline: 18px; }
+      main.wrap { padding-top: 32px; }
+      .calculator { grid-template-columns: 1fr; }
+      .pane { padding: 24px 20px; }
+      .summary { border-left: 0; border-top: 1px solid var(--border); }
+      .topbar .wrap { gap: 12px; height: 58px; }
+      .top-label { padding-left: 12px; }
+      .actions button { flex: 1; }
     }
-    h1 {
-      margin: 0;
-      font-size: 2rem;
-      font-weight: 800;
-    }
-    input {
-      flex: 1;
-      padding: 12px;
-      font-size: 1.1rem;
-      border-radius: 8px;
-      border: 1px solid rgba(255,255,255,0.2);
-      background: transparent;
-      color: white;
-    }
-    input::placeholder {
-      color: rgba(255,255,255,0.3);
-    }
-    button {
-      padding: 12px 20px;
-      border: none;
-      border-radius: 8px;
-      background: linear-gradient(to right, #0ea5e9, #4f46e5);
-      color: white;
-      font-weight: bold;
-      cursor: pointer;
-      transition: transform 0.15s;
-    }
-    button:hover { transform: scale(1.02); }
-    button:active { transform: scale(0.96); }
-    .card {
-      margin-top: 20px;
-      padding: 15px;
-      border-radius: 12px;
-      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
-      border: 1px solid rgba(255,255,255,0.1);
-    }
-    .result {
-      font-size: 2rem;
-      font-weight: bold;
-      margin-top: 10px;
-    }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>INSTMANU_Оплата</h1>
-    <p>Калькулятор оплаты — анимированное пошаговое отображение результата</p>
-
-    <div style="margin-top:20px; display:flex; gap:10px; flex-wrap:wrap;">
-      <input type="text" id="amount" placeholder="Введите сумму, например 1200.50" />
-      <input type="text" id="ratio" placeholder="Процент оплаты, например 1% или 0.01" />
-      <button onclick="startCalculation()">Начать</button>
-      <button onclick="resetCalc()">Сброс</button>
+  <header class="topbar">
+    <div class="wrap">
+      <span class="logo">INSTMANU</span>
+      <span class="top-label">Оплата</span>
     </div>
-    <small style="display:block; margin-top:5px; color:rgba(255,255,255,0.6)">Формула: сумма × процент оплаты → +3% → × курс юаня к рублю</small>
-
-    <div class="card">
-      <div>Шаг 1 — Расчёт доли оплаты</div>
-      <div id="step1" class="result">0.00¥</div>
+  </header>
+  <main class="wrap">
+    <h1>Калькулятор оплаты</h1>
+    <p class="intro">Расчёт суммы платежа в рублях по стоимости в юанях.</p>
+    <div class="calculator">
+      <form class="pane" id="calculator" novalidate>
+        <h2>Параметры оплаты</h2>
+        <div class="field">
+          <label for="amount">Сумма</label>
+          <div class="input-shell">
+            <input id="amount" type="text" inputmode="decimal" placeholder="Например, 12 000,50" autocomplete="off" required>
+            <span class="unit">CNY</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="ratio">Доля оплаты</label>
+          <div class="input-shell">
+            <input id="ratio" type="text" inputmode="text" placeholder="100%" autocomplete="off" aria-describedby="ratio-hint">
+          </div>
+          <p class="hint" id="ratio-hint">Например: 30% или 0,3. Если поле пустое — 100%.</p>
+        </div>
+        <div class="actions">
+          <button type="submit" class="primary" id="calculate" disabled>Рассчитать</button>
+          <button type="reset" class="secondary">Сбросить</button>
+        </div>
+        <p id="error" class="error" role="alert"></p>
+      </form>
+      <section class="pane summary" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Расчёт платежа</h2>
+        <dl class="items">
+          <div class="item">
+            <dt>К оплате в юанях</dt>
+            <dd id="step1">—</dd>
+          </div>
+          <div class="item">
+            <dt>Курс за 1 CNY</dt>
+            <dd id="rate">—</dd>
+          </div>
+        </dl>
+        <p class="rate-note" id="rateLabel" role="status">Получение курса…</p>
+        <div class="total" aria-live="polite" aria-atomic="true">
+          <div class="total-label">Итого к оплате</div>
+          <div id="step3" class="result">— ₽</div>
+          <p class="formula">Сумма × доля оплаты × курс CNY/RUB</p>
+        </div>
+      </section>
     </div>
-
-    <div class="card">
-      <div>Шаг 2 — Увеличение на 3% после расчёта доли (комиссия, уплачиваемая банку)</div>
-      <div id="step2" class="result">0.00¥</div>
-    </div>
-
-    <div class="card">
-      <div id="rateLabel">Шаг 3 — Умножить на курс юаня к рублю: получение данных...</div>
-      <div id="step3" class="result">0.00₽</div>
-    </div>
-  </div>
+  </main>
 
   <script>
-  let animFrameIds = [];
-  let cnyRate = 11.2; // 默认值
+    const $ = id => document.getElementById(id);
+    const money = new Intl.NumberFormat('ru-RU', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    const rateFormat = new Intl.NumberFormat('ru-RU', {minimumFractionDigits: 4, maximumFractionDigits: 4});
+    let cnyRate = 11.2;
+    let rateReady = false;
 
-  async function fetchCnyRate() {
-    try {
-      const resp = await fetch("https://www.cbr-xml-daily.ru/daily_json.js");
-      const data = await resp.json();
-      const nominal = data.Valute.CNY.Nominal;
-      const value = data.Valute.CNY.Value;
-      cnyRate = value / nominal; 
-      document.querySelector("#rateLabel").textContent =
-        "Шаг 3 — Умножить на курс юаня к рублю: " + cnyRate.toFixed(4);
-    } catch (e) {
-	  document.querySelector("#rateLabel").textContent = "Шаг 3 — Умножить на курс юаня к рублю: не удалось получить курс, используется значение 11.2";
-      console.error("Не удалось получить курс, используется значение 11.2", e);
-    }
-  }
-  fetchCnyRate();
-
-  function animateValue(from, to, duration, setter) {
-    const start = performance.now();
-    function step(now) {
-      const t = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - t, 3);
-      const cur = from + (to - from) * eased;
-      setter(cur);
-      if (t < 1) {
-        const id = requestAnimationFrame(step);
-        animFrameIds.push(id);
-      } else {
-        setter(to);
+    async function fetchCnyRate() {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 6500);
+      try {
+        const response = await fetch('https://www.cbr-xml-daily.ru/daily_json.js', {signal: controller.signal, cache: 'no-store'});
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const data = await response.json();
+        const value = Number(data.Valute.CNY.Value) / Number(data.Valute.CNY.Nominal);
+        if (!Number.isFinite(value) || value <= 0) throw new Error('Invalid rate');
+        cnyRate = value;
+        const date = typeof data.Date === 'string' ? data.Date.match(/^(\d{4})-(\d{2})-(\d{2})/) : null;
+        $('rateLabel').textContent = 'Курс Банка России' + (date ? ' на ' + date[3] + '.' + date[2] + '.' + date[1] : '') + ' · cbr-xml-daily.ru';
+      } catch (error) {
+        $('rateLabel').textContent = 'Курс не получен. Используется резервное значение 11,2 ₽; проверьте курс перед оплатой.';
+        $('rateLabel').classList.add('warning');
+      } finally {
+        clearTimeout(timeout);
+        $('rate').textContent = rateFormat.format(cnyRate) + ' ₽';
+        rateReady = true;
+        $('calculate').disabled = false;
       }
     }
-    const id = requestAnimationFrame(step);
-    animFrameIds.push(id);
-  }
 
-  function parseRatio(value) {
-    if (!value) return 1;
-    value = value.trim().replace(",", "."); // ✅ 支持逗号小数
-    if (value.endsWith("%")) {
-      const num = parseFloat(value.replace("%", ""));
-      return num / 100;
+    function parseNumber(value) {
+      const normalized = value.trim().replace(/\s/g, '').replace(',', '.');
+      if (!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(normalized)) return NaN;
+      return Number(normalized);
     }
-    const num = parseFloat(value);
-    if (num > 1) {
-      return num / 100;
+
+    function parseRatio(value) {
+      const raw = value.trim();
+      if (!raw) return 1;
+      const percent = raw.endsWith('%');
+      const number = parseNumber(percent ? raw.slice(0, -1) : raw);
+      return percent || number > 1 ? number / 100 : number;
     }
-    return num;
-  }
 
-  function startCalculation() {
-    resetCalc(false);
-    const amount = parseFloat(document.getElementById("amount").value.replace(/\s/g, "").replace(",", "."));
-    const ratioInput = document.getElementById("ratio").value;
-    const ratio = parseRatio(ratioInput);
-
-    if (!amount || !ratio) return;
-
-    const s1 = amount * ratio;
-    const s2 = s1 * 1.03;
-    const s3 = s2 * cnyRate;
-
-    // 每一步动画从上一步的值开始
-    animateValue(amount, s1, 300, v => document.getElementById("step1").textContent = v.toFixed(2)+"¥");
-    animateValue(s1, s2, 375, v => document.getElementById("step2").textContent = v.toFixed(2)+"¥");
-    animateValue(s2, s3, 450, v => document.getElementById("step3").textContent = v.toFixed(2)+"₽");
-  }
-
-  function resetCalc(clearInput = true) {
-    animFrameIds.forEach(id => cancelAnimationFrame(id));
-    animFrameIds = [];
-    document.getElementById("step1").textContent = "0.00¥";
-    document.getElementById("step2").textContent = "0.00¥";
-    document.getElementById("step3").textContent = "0.00₽";
-    if (clearInput) {
-      document.getElementById("amount").value = "";
-      document.getElementById("ratio").value = "";
+    function clearResult() {
+      $('step1').textContent = '—';
+      $('step3').textContent = '— ₽';
+      $('error').textContent = '';
+      $('amount').removeAttribute('aria-invalid');
+      $('ratio').removeAttribute('aria-invalid');
     }
-  }
-</script>
+
+    function showError(id, message) {
+      $(id).setAttribute('aria-invalid', 'true');
+      $('error').textContent = message;
+      $(id).focus();
+    }
+
+    function startCalculation(event) {
+      event.preventDefault();
+      clearResult();
+      if (!rateReady) return;
+      const amount = parseNumber($('amount').value);
+      const ratio = parseRatio($('ratio').value);
+      if (!Number.isFinite(amount) || amount <= 0) {
+        showError('amount', 'Введите корректную сумму больше нуля.'); return;
+      }
+      if (!Number.isFinite(ratio) || ratio < 0 || ratio > 1) {
+        showError('ratio', 'Введите долю оплаты от 0% до 100%.'); return;
+      }
+      const cny = amount * ratio;
+      const rub = cny * cnyRate;
+      if (!Number.isFinite(rub)) {
+        showError('amount', 'Сумма слишком велика.'); return;
+      }
+      $('step1').textContent = money.format(cny) + ' ¥';
+      $('step3').textContent = money.format(rub) + ' ₽';
+    }
+
+    $('calculator').addEventListener('submit', startCalculation);
+    $('calculator').addEventListener('reset', clearResult);
+    $('calculator').addEventListener('input', clearResult);
+    fetchCnyRate();
+  </script>
 </body>
 </html>
-
-
-
